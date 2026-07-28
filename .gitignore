@@ -1,0 +1,9 @@
+# IDE and System Files
+.idea/
+.vscode/
+.artifacts/
+node_modules/
+build/
+dist/
+*.log
+.env
