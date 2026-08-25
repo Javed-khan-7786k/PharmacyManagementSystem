@@ -14,6 +14,8 @@ client/.env
 server/.env
 
 # Build Output & Distribution
+dist/
+build/
 client/dist/
 client/build/
 client/.vite/
@@ -30,8 +32,9 @@ server/uploads/*
 !server/uploads/.gitkeep
 
 # IDE, OS & System Files
-.vscode/
 .idea/
+.vscode/
+.artifacts/
 *.suo
 *.ntvs*
 *.njsproj
